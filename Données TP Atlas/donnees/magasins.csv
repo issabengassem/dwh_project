@@ -1,0 +1,14 @@
+code_magasin,nom_magasin,ville,region,format,surface_m2,date_ouverture,latitude,longitude
+M01,Atlas Agadir Centre,Agadir,Souss-Massa,Hyper,4200,2015-03-12,30.4202,-9.5982
+M02,Atlas Agadir Founty,Agadir,Souss-Massa,Super,1800,2018-06-01,30.3986,-9.587
+M03,Atlas Inezgane,Inezgane,Souss-Massa,Super,1500,2017-09-20,30.355,-9.54
+M04,Atlas Taroudant,Taroudant,Souss-Massa,Proxi,650,2020-02-15,30.4703,-8.877
+M05,Atlas Tiznit,Tiznit,Souss-Massa,Proxi,600,2021-04-10,29.6974,-9.7316
+M06,Atlas Marrakech Guéliz,Marrakech,Marrakech-Safi,Hyper,4800,2014-11-05,31.634,-8.01
+M07,Atlas Marrakech Massira,Marrakech,Marrakech-Safi,Super,2000,2019-01-22,31.605,-8.048
+M08,Atlas Essaouira,Essaouira,Marrakech-Safi,Proxi,700,2020-07-01,31.5085,-9.7595
+M09,Atlas Casablanca Maârif,Casablanca,Casablanca-Settat,Hyper,5200,2013-04-18,33.585,-7.632
+M10,Atlas Casablanca Ain Sebaâ,Casablanca,Casablanca-Settat,Super,2200,2016-10-03,33.605,-7.53
+M11,Atlas Rabat Agdal,Rabat,Rabat-Salé-Kénitra,Super,2100,2017-05-14,33.999,-6.851
+M12,Atlas Fès Saïss,Fès,Fès-Meknès,Super,1900,2018-12-08,34.018,-5.0
+M13,Atlas Tanger Malabata,Tanger,Tanger-Tétouan-Al Hoceïma,Super,2000,2025-03-03,35.77,-5.77
